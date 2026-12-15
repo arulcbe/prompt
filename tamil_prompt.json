@@ -1,0 +1,29 @@
+{
+  "scale_prompt": {
+    "subject": {
+      "archetype": "1960s South Indian Tamil comic actor in his 30s portraying Dharumi, a poor temple priest",
+      "physical_appearance": "Thin build, highly expressive face, wide-eyed, animated, and exasperated facial expressions, traditional tuft of hair (kudumi)",
+      "attire_and_markings": "Simple, slightly worn white cotton veshti (dhoti), sacred thread (poonool) draped across bare chest, three horizontal white vibhuti (sacred ash) stripes on forehead and arms"
+    },
+    "composition": {
+      "shot_type": "Medium tracking shot",
+      "camera_movement": "Smooth lateral tracking movement following the actor's lively pacing across the frame",
+      "framing": "Subject positioned dynamically in the foreground and midground against a deep perspective of temple pillars",
+      "aspect_ratio": "4:3"
+    },
+    "action": {
+      "primary_movement": "Pacing frantically back and forth in front of a grand stone sanctum",
+      "interaction": "Arguing passionately, pleading, and conversing humorously with an unseen deity off-camera",
+      "gestures": "Rapid, exaggerated theatrical hand gestures—counting imaginary gold coins in the air with his fingers, throwing both hands up in dramatic disbelief, and shaking his head in comic frustration"
+    },
+    "location": {
+      "setting": "Interior of an ancient Madurai stone temple corridor",
+      "architectural_details": "Intricately carved granite pillars, ornate South Indian Dravidian temple sculptures, heavy stone flooring, and the grand entrance to an inner sanctum in the background"
+    },
+    "aesthetics": {
+      "era_and_style": "Vintage 1960s black-and-white South Indian cinema, classic 1965 Kollywood studio cinematography",
+      "lighting": "Dramatic chiaroscuro studio lighting, high-contrast key lighting casting crisp, deep shadows across the carved stone pillars and the actor's face",
+      "texture_and_film_stock": "Authentic 35mm monochrome film grain, soft vintage lens halation, rich silver-gelatin tonal range, theatrical stage-inspired blocking"
+    }
+  }
+}
