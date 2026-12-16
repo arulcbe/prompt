@@ -1,0 +1,29 @@
+{
+  "scale_prompt": {
+    "subject": {
+      "archetype": "Contemporary 2026 South Indian Tamil actor in his 30s portraying Dharumi, a poor temple priest",
+      "physical_appearance": "Thin build, expressive and relatable face, animated yet grounded comedic expressions, traditional tuft of hair (kudumi), realistic skin texture with subtle sweat sheen",
+      "attire_and_markings": "Simple, slightly worn off-white handloom cotton veshti (dhoti), sacred thread (poonool) draped across bare chest, three horizontal white vibhuti (sacred ash) stripes with a small kumkum dot on forehead and arms"
+    },
+    "composition": {
+      "shot_type": "Medium tracking shot",
+      "camera_movement": "Fluid Steadicam or gimbal lateral tracking movement smoothly following the actor's brisk pacing",
+      "framing": "Subject framed dynamically in the foreground with shallow depth of field against receding temple pillars",
+      "aspect_ratio": "2.39:1 widescreen anamorphic"
+    },
+    "action": {
+      "primary_movement": "Pacing restlessly back and forth in front of a grand stone sanctum",
+      "interaction": "Arguing passionately, pleading, and conversing humorously with an unseen deity off-camera",
+      "gestures": "Expressive, natural hand gestures—counting imaginary gold coins in the air with his fingers, throwing his hands up in exasperated disbelief, and shaking his head in relatable comic frustration"
+    },
+    "location": {
+      "setting": "Real-world interior of an ancient Madurai stone temple corridor",
+      "architectural_details": "Weathered, intricately carved granite pillars, aged South Indian Dravidian sculptures, worn stone slabs, warm brass oil lamps (kuththu vilakku), and the dimly lit entrance to an inner sanctum in the background"
+    },
+    "aesthetics": {
+      "era_and_style": "Modern 2026 South Indian cinema, contemporary big-budget Kollywood cinematography",
+      "lighting": "Naturalistic atmospheric lighting, dramatic shafts of warm daylight cutting through stone vents mixed with the warm amber glow of flickering temple oil lamps, soft natural shadows",
+      "texture_and_film_stock": "Shot on modern large-format digital cinema camera (ARRI Alexa 35 aesthetic), anamorphic lens bokeh, rich natural color palette with warm earth and gold tones, crisp 4K detail, grounded naturalistic acting"
+    }
+  }
+}
