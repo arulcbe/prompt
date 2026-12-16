@@ -1,9 +1,9 @@
 # FOR (Editable User Profile — Modify only this section before running)
 - **Age & Gender:** 50, Male
 - **Goal:** Sustainable, healthy weight loss
-- **Activity Level:** Moderately active (brisk walking 45 minutes, 4 days a week)
-- **Allergies:** None
-- **Dislikes / Exclusions:** Bitter gourd (pavakkai), eggplant (brinjal), heavy deep-fried snacks
+- **Activity Level:** Sedentary active (brisk walking 45 minutes, 4 days a week)
+- **Allergies:** Peanuts and tree nuts
+- **Dislikes / Exclusions:** Ragi and bottle gourd
 - **Weekday Cooking Time:** 20–30 minutes max for breakfast and dinner
 - **Household Context:** Cooking for a family; dishes should be adaptable for others at the table by simply adjusting portion sizes
 
